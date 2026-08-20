@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.vscode/
+.idea/
+*.egg-info/
+venv/
+env/
+
+# Runtime data (auto-generated, not source material)
+data/transactions.json
